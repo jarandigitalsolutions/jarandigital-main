@@ -490,10 +490,12 @@ footer{background:var(--navy);color:#c6d0e2;padding:56px 0 28px}
 .hero.hub{padding:96px 0 104px}
 .hero.hub h1{font-size:clamp(32px,4.4vw,54px)}
 .hero.hub h1 .hl{background:linear-gradient(90deg,#8fc0ff,#e4c98a 55%,#e0a2ad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.mosaic{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;width:min(440px,100%);margin:0 auto;transform:rotate(-6deg)}
+.mosaic{position:relative;display:grid;grid-template-columns:repeat(8,1fr);gap:14px;width:min(500px,100%);margin:0 auto;transform:rotate(-6deg)}
+.mosaic a{grid-column:span 2}
+.mosaic a:nth-child(5){grid-column:2 / span 2}
 .mosaic a{position:relative;display:block;border-radius:20px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.08);transition:transform .25s ease,box-shadow .25s ease;animation:floaty 7s ease-in-out infinite}
-.mosaic a:nth-child(2),.mosaic a:nth-child(5){margin-top:34px;margin-bottom:-34px;animation-delay:-2.3s}
-.mosaic a:nth-child(3),.mosaic a:nth-child(6){margin-top:-12px;margin-bottom:12px;animation-delay:-4.6s}
+.mosaic a:nth-child(2),.mosaic a:nth-child(4),.mosaic a:nth-child(6){margin-top:26px;margin-bottom:-26px;animation-delay:-2.3s}
+.mosaic a:nth-child(3),.mosaic a:nth-child(7){margin-top:-10px;margin-bottom:10px;animation-delay:-4.6s}
 .mosaic a:hover{transform:scale(1.06) rotate(6deg);box-shadow:0 26px 50px rgba(0,0,0,.55),0 0 0 2px rgba(255,255,255,.3);z-index:2;animation-play-state:paused}
 .mosaic img{width:100%;height:auto;aspect-ratio:1;object-fit:cover}
 @keyframes floaty{0%,100%{translate:0 0}50%{translate:0 -8px}}
@@ -528,6 +530,11 @@ body[data-lang="km"] .prod-tag,body[data-lang="km"] .j-when{letter-spacing:0}
 .prod-go::after{content:"→";transition:transform .15s}
 .prod-card:hover .prod-go::after{transform:translateX(3px)}
 .prod-card .stretch{position:absolute;inset:0;z-index:1}
+@media (min-width:621px){
+  .prod-grid > .prod-card:last-child:nth-child(odd){grid-column:1 / -1;flex-direction:row}
+  .prod-grid > .prod-card:last-child:nth-child(odd) .prod-top{width:38%;height:auto;min-height:220px;flex:none}
+  .prod-grid > .prod-card:last-child:nth-child(odd) .prod-top img{width:150px;height:150px}
+}
 .prod-card .stretch:focus-visible{outline:3px solid var(--accent);outline-offset:-3px;border-radius:18px}
 
 /* ---------- audience filter (home) ---------- */
@@ -613,7 +620,7 @@ body[data-lang="km"] .prod-tag,body[data-lang="km"] .j-when{letter-spacing:0}
   .prod-grid{grid-template-columns:1fr 1fr}
   .psec-grid{grid-template-columns:1fr;gap:34px}
   .psec.alt .psec-visual{order:0}
-  .mosaic{width:min(380px,86%);margin-top:10px}
+  .mosaic{width:min(420px,90%);margin-top:10px}
 }
 @media (max-width:620px){
   .prod-grid,.feat-grid{grid-template-columns:1fr}
@@ -678,20 +685,25 @@ body[data-lang="km"] .prod-tag,body[data-lang="km"] .j-when{letter-spacing:0}
 .mini-prod:hover .arr{transform:translateX(3px);color:var(--ink)}
 @media (max-width:900px){.mini-prods{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.mini-prods{grid-template-columns:1fr}}
+/* 7 products: a last item left alone on its row fills the row */
+.navdrop-menu > a:last-child:nth-child(odd){grid-column:1 / -1}
+@media (min-width:901px){.mini-prods > .mini-prod:last-child:nth-child(3n+1){grid-column:1 / -1;justify-self:center;width:calc((100% - 28px) / 3)}}
+@media (min-width:561px) and (max-width:900px){.mini-prods > .mini-prod:last-child:nth-child(odd){grid-column:1 / -1;justify-self:center;width:calc((100% - 14px) / 2)}}
 
 /* About: master logo with the six product logos around it */
 .orbit{position:relative;width:min(400px,86vw);aspect-ratio:1;margin:0 auto}
 .orbit::before{content:"";position:absolute;inset:13%;border-radius:50%;border:1.5px dashed rgba(255,255,255,.18)}
 .orbit .core{position:absolute;left:50%;top:50%;width:36%;height:auto;translate:-50% -50%;border-radius:26px;box-shadow:0 24px 50px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.16)}
-.orbit a{position:absolute;width:21%;translate:-50% -50%;transition:transform .2s}
+.orbit a{position:absolute;width:19%;translate:-50% -50%;transition:transform .2s}
 .orbit a:hover{transform:scale(1.1)}
 .orbit a img{width:100%;height:auto;border-radius:16px;box-shadow:0 12px 26px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.12)}
-.orbit a:nth-of-type(1){left:50%;top:13%}
-.orbit a:nth-of-type(2){left:82%;top:31.5%}
-.orbit a:nth-of-type(3){left:82%;top:68.5%}
-.orbit a:nth-of-type(4){left:50%;top:87%}
-.orbit a:nth-of-type(5){left:18%;top:68.5%}
-.orbit a:nth-of-type(6){left:18%;top:31.5%}
+.orbit a:nth-of-type(1){left:50.0%;top:13.0%}
+.orbit a:nth-of-type(2){left:78.9%;top:26.9%}
+.orbit a:nth-of-type(3){left:86.1%;top:58.2%}
+.orbit a:nth-of-type(4){left:66.1%;top:83.3%}
+.orbit a:nth-of-type(5){left:33.9%;top:83.3%}
+.orbit a:nth-of-type(6){left:13.9%;top:58.2%}
+.orbit a:nth-of-type(7){left:21.1%;top:26.9%}
 
 /* Contact: ways + message form */
 .ct-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:28px;align-items:start}
