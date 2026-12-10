@@ -467,6 +467,7 @@ footer{background:var(--navy);color:#c6d0e2;padding:56px 0 28px}
 .pc-moment{--pc:#123d2f;--pc2:#1d5a45;--pa:#a9cdb5}
 .pc-menu{--pc:#2a1a0e;--pc2:#5a3a1f;--pa:#d9b47e}
 .pc-booth{--pc:#2e1b52;--pc2:#4a3380;--pa:#c2b0ec}
+.pc-dashboard{--pc:#050c22;--pc2:#22407a;--pa:#bdf0dc}
 
 /* ---------- header: products dropdown ---------- */
 .navdrop{position:relative}
