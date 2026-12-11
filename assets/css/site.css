@@ -469,6 +469,7 @@ footer{background:var(--navy);color:#c6d0e2;padding:56px 0 28px}
 .pc-booth{--pc:#2e1b52;--pc2:#4a3380;--pa:#c2b0ec}
 .pc-dashboard{--pc:#050c22;--pc2:#22407a;--pa:#bdf0dc}
 .pc-pos{--pc:#0d0905;--pc2:#4a3518;--pa:#f3d98f}
+.pc-webdesk{--pc:#071a45;--pc2:#1d5fc4;--pa:#a9cdff}
 
 /* ---------- header: products dropdown ---------- */
 .navdrop{position:relative}
@@ -493,6 +494,7 @@ footer{background:var(--navy);color:#c6d0e2;padding:56px 0 28px}
 .hero.hub h1 .hl{background:linear-gradient(90deg,#8fc0ff,#e4c98a 55%,#e0a2ad);-webkit-background-clip:text;background-clip:text;color:transparent}
 .mosaic{position:relative;display:grid;grid-template-columns:repeat(8,1fr);gap:14px;width:min(500px,100%);margin:0 auto;transform:rotate(-6deg)}
 .mosaic a{grid-column:span 2}
+.mosaic a:nth-child(9){grid-column:4 / span 2}
 .mosaic a{position:relative;display:block;border-radius:20px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.08);transition:transform .25s ease,box-shadow .25s ease;animation:floaty 7s ease-in-out infinite}
 .mosaic a:nth-child(2),.mosaic a:nth-child(4),.mosaic a:nth-child(6),.mosaic a:nth-child(8){margin-top:26px;margin-bottom:-26px;animation-delay:-2.3s}
 .mosaic a:nth-child(3),.mosaic a:nth-child(7){margin-top:-10px;margin-bottom:10px;animation-delay:-4.6s}
@@ -700,13 +702,14 @@ body[data-lang="km"] .prod-tag,body[data-lang="km"] .j-when{letter-spacing:0}
 .orbit a:hover{transform:scale(1.1)}
 .orbit a img{width:100%;height:auto;border-radius:16px;box-shadow:0 12px 26px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.12)}
 .orbit a:nth-of-type(1){left:50.0%;top:13.0%}
-.orbit a:nth-of-type(2){left:76.2%;top:23.8%}
-.orbit a:nth-of-type(3){left:87.0%;top:50.0%}
-.orbit a:nth-of-type(4){left:76.2%;top:76.2%}
-.orbit a:nth-of-type(5){left:50.0%;top:87.0%}
-.orbit a:nth-of-type(6){left:23.8%;top:76.2%}
-.orbit a:nth-of-type(7){left:13.0%;top:50.0%}
-.orbit a:nth-of-type(8){left:23.8%;top:23.8%}
+.orbit a:nth-of-type(2){left:73.8%;top:21.7%}
+.orbit a:nth-of-type(3){left:86.4%;top:43.6%}
+.orbit a:nth-of-type(4){left:82.0%;top:68.5%}
+.orbit a:nth-of-type(5){left:62.7%;top:84.8%}
+.orbit a:nth-of-type(6){left:37.3%;top:84.8%}
+.orbit a:nth-of-type(7){left:18.0%;top:68.5%}
+.orbit a:nth-of-type(8){left:13.6%;top:43.6%}
+.orbit a:nth-of-type(9){left:26.2%;top:21.7%}
 
 /* Contact: ways + message form */
 .ct-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:28px;align-items:start}
@@ -738,3 +741,17 @@ body[data-lang="km"] .prod-tag,body[data-lang="km"] .j-when{letter-spacing:0}
 /* 404 */
 .nf-wrap{max-width:900px}
 .nf .mini-prods{margin-top:40px}
+
+/* ---------- home hero: logos on a turning globe (site.js adds .globe) ---------- */
+.mosaic.globe{display:block;width:min(500px,100%);aspect-ratio:1;transform:none;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+.mosaic.globe:active{cursor:grabbing}
+.mosaic.globe a{position:absolute;left:0;top:0;width:25%;margin:0!important;animation:none;transition:box-shadow .25s ease;will-change:transform,opacity}
+.mosaic.globe a:hover,.mosaic.globe a:focus-visible{box-shadow:0 26px 50px rgba(0,0,0,.55),0 0 0 2px rgba(255,255,255,.45)}
+.mosaic.globe img{pointer-events:none}
+.globe-shell{position:absolute;inset:14%;border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle at 35% 30%,rgba(143,192,255,.18),rgba(57,135,229,.06) 45%,transparent 70%);
+  box-shadow:inset 0 0 0 1px rgba(143,192,255,.16),0 0 80px rgba(57,135,229,.18)}
+.globe-shell::before,.globe-shell::after{content:"";position:absolute;inset:0;border-radius:50%;border:1px solid rgba(143,192,255,.13)}
+.globe-shell::before{transform:scaleX(.42)}
+.globe-shell::after{transform:scaleY(.3) rotate(0deg)}
+@media (max-width:900px){.mosaic.globe{width:min(400px,88vw)}}
