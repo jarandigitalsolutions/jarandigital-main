@@ -470,6 +470,7 @@ footer{background:var(--navy);color:#c6d0e2;padding:56px 0 28px}
 .pc-booth{--pc:#2e1b52;--pc2:#4a3380;--pa:#c2b0ec}
 .pc-dashboard{--pc:#050c22;--pc2:#22407a;--pa:#bdf0dc}
 .pc-pos{--pc:#0d0905;--pc2:#4a3518;--pa:#f3d98f}
+.pc-rental{--pc:#6e2a14;--pc2:#9a4526;--pa:#ffe2cf}
 .pc-webdesk{--pc:#071a45;--pc2:#1d5fc4;--pa:#a9cdff}
 
 /* ---------- header: products dropdown ---------- */
@@ -703,24 +704,16 @@ body[data-lang="km"] .prod-tag,body[data-lang="km"] .j-when{letter-spacing:0}
 .orbit a:hover{transform:scale(1.1)}
 .orbit a img{width:100%;height:auto;border-radius:16px;box-shadow:0 12px 26px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.12)}
 .orbit a:nth-of-type(1){left:50.0%;top:13.0%}
-.orbit a:nth-of-type(2){left:71.7%;top:20.1%}
-.orbit a:nth-of-type(3){left:85.2%;top:38.6%}
-.orbit a:nth-of-type(4){left:85.2%;top:61.4%}
-.orbit a:nth-of-type(5){left:71.7%;top:79.9%}
-.orbit a:nth-of-type(6){left:50.0%;top:87.0%}
-.orbit a:nth-of-type(7){left:28.3%;top:79.9%}
-.orbit a:nth-of-type(8){left:14.8%;top:61.4%}
-.orbit a:nth-of-type(9){left:14.8%;top:38.6%}
-.orbit a:nth-of-type(10){left:28.3%;top:20.1%}
-
-.orbit a:nth-of-type(2){left:73.8%;top:21.7%}
-.orbit a:nth-of-type(3){left:86.4%;top:43.6%}
-.orbit a:nth-of-type(4){left:82.0%;top:68.5%}
-.orbit a:nth-of-type(5){left:62.7%;top:84.8%}
-.orbit a:nth-of-type(6){left:37.3%;top:84.8%}
-.orbit a:nth-of-type(7){left:18.0%;top:68.5%}
-.orbit a:nth-of-type(8){left:13.6%;top:43.6%}
-.orbit a:nth-of-type(9){left:26.2%;top:21.7%}
+.orbit a:nth-of-type(2){left:70.0%;top:18.9%}
+.orbit a:nth-of-type(3){left:83.7%;top:34.6%}
+.orbit a:nth-of-type(4){left:86.6%;top:55.3%}
+.orbit a:nth-of-type(5){left:78.0%;top:74.2%}
+.orbit a:nth-of-type(6){left:60.4%;top:85.5%}
+.orbit a:nth-of-type(7){left:39.6%;top:85.5%}
+.orbit a:nth-of-type(8){left:22.0%;top:74.2%}
+.orbit a:nth-of-type(9){left:13.4%;top:55.3%}
+.orbit a:nth-of-type(10){left:16.3%;top:34.6%}
+.orbit a:nth-of-type(11){left:30.0%;top:18.9%}
 
 /* Contact: ways + message form */
 .ct-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:28px;align-items:start}
