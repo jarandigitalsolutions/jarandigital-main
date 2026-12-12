@@ -471,6 +471,7 @@ footer{background:var(--navy);color:#c6d0e2;padding:56px 0 28px}
 .pc-dashboard{--pc:#050c22;--pc2:#22407a;--pa:#bdf0dc}
 .pc-pos{--pc:#0d0905;--pc2:#4a3518;--pa:#f3d98f}
 .pc-rental{--pc:#6e2a14;--pc2:#9a4526;--pa:#ffe2cf}
+.pc-shop{--pc:#4a2803;--pc2:#a0640b;--pa:#ffe6b0}
 .pc-webdesk{--pc:#071a45;--pc2:#1d5fc4;--pa:#a9cdff}
 
 /* ---------- header: products dropdown ---------- */
@@ -700,20 +701,21 @@ body[data-lang="km"] .prod-tag,body[data-lang="km"] .j-when{letter-spacing:0}
 .orbit{position:relative;width:min(400px,86vw);aspect-ratio:1;margin:0 auto}
 .orbit::before{content:"";position:absolute;inset:13%;border-radius:50%;border:1.5px dashed rgba(255,255,255,.18)}
 .orbit .core{position:absolute;left:50%;top:50%;width:36%;height:auto;translate:-50% -50%;border-radius:26px;box-shadow:0 24px 50px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.16)}
-.orbit a{position:absolute;width:19%;translate:-50% -50%;transition:transform .2s}
+.orbit a{position:absolute;width:16%;translate:-50% -50%;transition:transform .2s}
 .orbit a:hover{transform:scale(1.1)}
 .orbit a img{width:100%;height:auto;border-radius:16px;box-shadow:0 12px 26px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.12)}
-.orbit a:nth-of-type(1){left:50.0%;top:13.0%}
-.orbit a:nth-of-type(2){left:70.0%;top:18.9%}
-.orbit a:nth-of-type(3){left:83.7%;top:34.6%}
-.orbit a:nth-of-type(4){left:86.6%;top:55.3%}
-.orbit a:nth-of-type(5){left:78.0%;top:74.2%}
-.orbit a:nth-of-type(6){left:60.4%;top:85.5%}
-.orbit a:nth-of-type(7){left:39.6%;top:85.5%}
-.orbit a:nth-of-type(8){left:22.0%;top:74.2%}
-.orbit a:nth-of-type(9){left:13.4%;top:55.3%}
-.orbit a:nth-of-type(10){left:16.3%;top:34.6%}
-.orbit a:nth-of-type(11){left:30.0%;top:18.9%}
+.orbit a:nth-of-type(1){left:59.6%;top:14.3%}
+.orbit a:nth-of-type(2){left:76.2%;top:23.8%}
+.orbit a:nth-of-type(3){left:85.7%;top:40.4%}
+.orbit a:nth-of-type(4){left:85.7%;top:59.6%}
+.orbit a:nth-of-type(5){left:76.2%;top:76.2%}
+.orbit a:nth-of-type(6){left:59.6%;top:85.7%}
+.orbit a:nth-of-type(7){left:40.4%;top:85.7%}
+.orbit a:nth-of-type(8){left:23.8%;top:76.2%}
+.orbit a:nth-of-type(9){left:14.3%;top:59.6%}
+.orbit a:nth-of-type(10){left:14.3%;top:40.4%}
+.orbit a:nth-of-type(11){left:23.8%;top:23.8%}
+.orbit a:nth-of-type(12){left:40.4%;top:14.3%}
 
 /* Contact: ways + message form */
 .ct-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:28px;align-items:start}
