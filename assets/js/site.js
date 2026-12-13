@@ -287,7 +287,7 @@
       nf_p:"តំណភ្ជាប់ដែលអ្នកចុច ប្រហែលជាផ្លាស់ប្តូរ ឬលែងមានទៀតហើយ។ សូមសាកល្បងតំណខាងក្រោម។",
       nf_home:"ត្រឡប់ទៅទំព័រដើម",
       foot_tagline:"សេវាឌីជីថលដែលជួយឲ្យអ្នក និងអាជីវកម្មរបស់អ្នកលេចធ្លោ។",
-      foot_explore:"ស្វែងរក", foot_contact:"ទំនាក់ទំនង", foot_legal:"រក្សាសិទ្ធិគ្រប់យ៉ាង"
+      foot_explore:"ស្វែងរក", foot_contact:"ទំនាក់ទំនង", foot_legal:"រក្សាសិទ្ធិគ្រប់យ៉ាង", foot_privacy:"ឯកជនភាព"
     },
     en: {
       /* ---- v2.1: inner pages ---- */
@@ -573,7 +573,7 @@
       nf_p:"The link you followed may have moved or no longer exists. Try one of the links below.",
       nf_home:"Back to home",
       foot_tagline:"Digital services that help you and your business stand out.",
-      foot_explore:"Explore", foot_contact:"Contact", foot_legal:"All rights reserved"
+      foot_explore:"Explore", foot_contact:"Contact", foot_legal:"All rights reserved", foot_privacy:"Privacy"
     }
   };
 
