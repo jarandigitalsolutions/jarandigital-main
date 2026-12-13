@@ -26,8 +26,6 @@ $pageList = [ordered]@{
   "index.html"                  = "Home  -  /"
   "products.html"               = "Products  -  /products"
   "about.html"                  = "About Us  -  /about"
-  "cv.html"                     = "Jaran CV  -  /cv"
-  "cv-templates.html"           = "All CV Templates  -  /cv-templates"
   "contact.html"                = "Contact Us  -  /contact"
   "404.html"                    = "Page not found  -  404"
 }
