@@ -578,7 +578,7 @@
   };
 
   var TPL_KEYS = ["t1","t2","t3","t4","t5","t6"];
-  var TG_HANDLE = "jarandigitalservices_cambodia";
+  var TG_BOT = "JaranDigitalBot"; /* Jaran Digital contact bot */
   var currentLang = "en";
   var TPL_LANGS = ["en","kh","zh"];
   var TPL_LANG_NAMES = {en:"English", kh:"Khmer", zh:"Chinese"};
@@ -633,7 +633,7 @@
         ? "សួស្តី! ខ្ញុំចង់បាន CV រចនាបថ \"" + taggedName + "\"។"
         : "Hi! I'd like the \"" + taggedName + "\" CV template.";
     }
-    return "https://t.me/"+TG_HANDLE+"?text="+encodeURIComponent(msg);
+    return "https://t.me/"+TG_BOT+"?start="+((kind === "einv" ? "invitation_" : "cv_") + taggedName.replace(/[^A-Za-z0-9]+/g, "-").replace(/^-|-$/g, "")).slice(0, 64);
   }
 
   function extractYouTubeId(url){
@@ -948,7 +948,7 @@
        when you retype it) leaves whatever is written in the HTML untouched. */
     var note = document.querySelector(".contact-note[data-i18n-note]");
     if(note){
-      note.innerHTML = I18N[lang].contact_note_pre + '<a href="https://t.me/'+TG_HANDLE+'" target="_blank" rel="noopener">Telegram</a>' + (lang==="km" ? "។" : ".");
+      note.innerHTML = I18N[lang].contact_note_pre + '<a href="https://t.me/'+TG_BOT+'?start=digital" target="_blank" rel="noopener">Telegram</a>' + (lang==="km" ? "។" : ".");
     }
     var kmBtn = document.getElementById("langBtnKm");
     var enBtn = document.getElementById("langBtnEn");
@@ -960,7 +960,7 @@
     }
     /* "ask about this product" tiles open Telegram with a ready message */
     document.querySelectorAll("a[data-ask]").forEach(function(a){
-      a.href = "https://t.me/"+TG_HANDLE+"?text="+encodeURIComponent(I18N[lang].ask_msg + a.getAttribute("data-ask") + (lang==="km" ? "។" : "."));
+      a.href = "https://t.me/"+TG_BOT+"?start="+a.getAttribute("data-ask").replace(/[^A-Za-z0-9]+/g, "-");
     });
     renderTemplates(lang);
     renderVideos(lang);
