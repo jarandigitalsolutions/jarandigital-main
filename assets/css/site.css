@@ -784,3 +784,54 @@ body[data-lang="km"] .only-en,body:not([data-lang="km"]) .only-km{display:none}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .legal a{color:#8fb6ff}}
 :root[data-theme="dark"] .legal .eyebrow{background:rgba(255,255,255,.08);color:#c9d6ee}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .legal .eyebrow{background:rgba(255,255,255,.08);color:#c9d6ee}}
+/* ---------- products page: the product pills drift around on the right ---------- */
+.hero.page.float .hero-grid{grid-template-columns:1fr;gap:0}
+.ptoc a{animation:drift var(--t,14s) ease-in-out var(--d,0s) infinite;transition:background .15s,transform .2s ease,box-shadow .2s ease}
+.ptoc a:hover,.ptoc a:focus-visible{animation-play-state:paused}
+@keyframes drift{
+  0%,100%{translate:0 0}
+  25%{translate:calc(var(--x1,.6)*var(--amp,3px)) calc(var(--y1,-1)*var(--amp,3px))}
+  50%{translate:calc(var(--x2,-.8)*var(--amp,3px)) calc(var(--y2,-.3)*var(--amp,3px))}
+  75%{translate:calc(var(--x3,.3)*var(--amp,3px)) calc(var(--y3,1)*var(--amp,3px))}
+}
+.pf-art{display:none}
+@media (min-width:1080px){
+  .hero.page.float{padding:56px 0 50px}
+  .hero.page.float .hero-grid{grid-template-columns:minmax(0,1fr) 540px;gap:40px}
+  .pfloat{position:relative;height:470px;--amp:13px}
+  .pfloat .ptoc{margin:0;display:block}
+  .pfloat .ptoc a{position:absolute;white-space:nowrap;background:#22304a;border-color:rgba(255,255,255,.2);box-shadow:0 12px 28px rgba(0,0,0,.35)}
+  .pfloat .ptoc a:hover,.pfloat .ptoc a:focus-visible{background:#2d4166;transform:scale(1.08);z-index:2}
+  .pfloat .ptoc a:nth-child(1){left:60px;top:20px}
+  .pfloat .ptoc a:nth-child(2){left:250px;top:2px}
+  .pfloat .ptoc a:nth-child(3){left:414px;top:42px}
+  .pfloat .ptoc a:nth-child(4){left:195px;top:90px}
+  .pfloat .ptoc a:nth-child(5){left:390px;top:122px}
+  .pfloat .ptoc a:nth-child(6){left:14px;top:108px}
+  .pfloat .ptoc a:nth-child(7){left:424px;top:206px}
+  .pfloat .ptoc a:nth-child(8){left:26px;top:198px}
+  .pfloat .ptoc a:nth-child(9){left:0px;top:288px}
+  .pfloat .ptoc a:nth-child(10){left:392px;top:290px}
+  .pfloat .ptoc a:nth-child(11){left:88px;top:362px}
+  .pfloat .ptoc a:nth-child(12){left:306px;top:340px}
+  .pfloat .ptoc a:nth-child(13){left:240px;top:420px}
+  .pf-art{display:block;position:absolute;inset:0;pointer-events:none}
+  .pf-art>span{position:absolute}
+  .pf-disc{left:75px;top:40px;width:390px;height:390px;border-radius:50%;background:radial-gradient(circle at 35% 30%,rgba(90,150,255,.26),rgba(90,150,255,.07) 70%)}
+  .pf-win{left:176px;top:168px;width:196px;height:138px;border-radius:14px;background:linear-gradient(160deg,rgba(122,180,255,.38),rgba(122,180,255,.14));border:1px solid rgba(160,200,255,.45);animation:floaty 9s ease-in-out infinite}
+  .pf-win>*{position:absolute;display:block}
+  .pf-win i{top:11px;width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.6)}
+  .pf-win i:nth-of-type(1){left:13px}.pf-win i:nth-of-type(2){left:25px}.pf-win i:nth-of-type(3){left:37px}
+  .pf-win b{top:33px;width:50px;height:40px;border-radius:7px;background:rgba(255,255,255,.2)}
+  .pf-win b:nth-of-type(1){left:13px}.pf-win b:nth-of-type(2){left:72px}.pf-win b:nth-of-type(3){left:131px}
+  .pf-win u{left:13px;height:6px;border-radius:6px;background:rgba(255,255,255,.28)}
+  .pf-win u:nth-of-type(1){top:87px;width:168px}.pf-win u:nth-of-type(2){top:101px;width:130px}.pf-win u:nth-of-type(3){top:115px;width:88px}
+  .pf-bit{display:grid;place-items:center;border-radius:10px;color:#fff;font-weight:800;font-size:15px;animation:floaty 8s ease-in-out -3s infinite}
+  .pf-bit.code{left:138px;top:290px;width:56px;height:40px;background:#c054d8}
+  .pf-bit.brace{left:364px;top:6px;width:42px;height:32px;background:#1594b8;font-size:13px;animation-duration:10s}
+  .pf-bit.play{left:452px;top:372px;width:60px;height:44px;background:#d552b4;animation-duration:11s}
+  .pf-bit.play::after{content:"";border-left:13px solid #fff;border-block:8px solid transparent}
+  .pf-dot{width:9px;height:9px;border-radius:50%;background:#7ab4ff;animation:floaty 6s ease-in-out infinite}
+  .pf-dot.d1{left:30px;top:70px}.pf-dot.d2{left:366px;top:92px;background:#f0609e}.pf-dot.d3{left:52px;top:430px;background:#f0609e}.pf-dot.d4{left:516px;top:262px}
+}
+@media (prefers-reduced-motion: reduce){.ptoc a,.pf-art *{animation:none!important}}

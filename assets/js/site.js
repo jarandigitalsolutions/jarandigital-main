@@ -1228,6 +1228,22 @@
   });
 })();
 
+/* ---------- products page: every pill gets its own random drift ---------- */
+(function(){
+  document.querySelectorAll(".ptoc a").forEach(function(a){
+    var ang = Math.random() * 6.283, dir = Math.random() < .5 ? 1 : -1;
+    for (var i = 1; i <= 3; i++){
+      ang += dir * (1.3 + Math.random() * 1.2);
+      var r = .6 + Math.random() * .4;
+      a.style.setProperty("--x" + i, (Math.cos(ang) * r).toFixed(2));
+      a.style.setProperty("--y" + i, (Math.sin(ang) * r).toFixed(2));
+    }
+    var t = 9 + Math.random() * 8;
+    a.style.setProperty("--t", t.toFixed(1) + "s");
+    a.style.setProperty("--d", (-Math.random() * t).toFixed(1) + "s");
+  });
+})();
+
 /* ---------- home hero: the product logos turn like a globe ----------
    Logos sit on a sphere (evenly spread, any number) that turns slowly.
    Drag or swipe to spin it; it pauses while the mouse is over a logo. */
