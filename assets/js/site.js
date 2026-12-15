@@ -1244,6 +1244,69 @@
   });
 })();
 
+/* ---------- products page (wide screens): the pills travel around the
+   whole right side, turn at the edges and steer past each other ---------- */
+(function(){
+  var box = document.querySelector(".pfloat .ptoc");
+  if(!box || !window.matchMedia || !window.requestAnimationFrame) return;
+  var wide = matchMedia("(min-width:1080px)"), calm = matchMedia("(prefers-reduced-motion: reduce)");
+  var GAP = 10, pills = [], raf = 0, last = 0, seen = true;
+  function start(){
+    stop();
+    if(!wide.matches || calm.matches) return;
+    box.classList.add("roam");
+    pills = [].map.call(box.children, function(a){
+      var s = 24 + Math.random() * 16, h = Math.random() * 6.283;
+      return {a:a, ox:a.offsetLeft, oy:a.offsetTop, x:a.offsetLeft, y:a.offsetTop, w:a.offsetWidth, h:a.offsetHeight,
+              s:s, vx:Math.cos(h) * s, vy:Math.sin(h) * s, turn:0};
+    });
+    last = 0; raf = requestAnimationFrame(step);
+  }
+  function stop(){
+    cancelAnimationFrame(raf); raf = 0;
+    box.classList.remove("roam");
+    pills.forEach(function(p){ p.a.style.translate = ""; });
+    pills = [];
+  }
+  function step(now){
+    raf = requestAnimationFrame(step);
+    var dt = last ? Math.min((now - last) / 1000, .05) : 0; last = now;
+    if(!seen || !dt) return;
+    var W = box.parentNode.clientWidth, H = box.parentNode.clientHeight;
+    pills.forEach(function(p){
+      p.held = p.a.matches(":hover,:focus-visible");
+      p.turn += (Math.random() - .5) * 3 * dt; p.turn *= 1 - .5 * dt;
+      var c = Math.cos(p.turn * dt), s = Math.sin(p.turn * dt), vx = p.vx * c - p.vy * s;
+      p.vy = p.vx * s + p.vy * c; p.vx = vx;
+    });
+    for(var i = 0; i < pills.length; i++) for(var k = i + 1; k < pills.length; k++){
+      var a = pills[i], b = pills[k];
+      var dx = (b.x + b.w / 2) - (a.x + a.w / 2), dy = (b.y + b.h / 2) - (a.y + a.h / 2);
+      var ox = (a.w + b.w) / 2 + GAP - Math.abs(dx), oy = (a.h + b.h) / 2 + GAP - Math.abs(dy);
+      if(ox <= 0 || oy <= 0) continue;
+      var f = Math.min(ox, oy) * 14 * dt;
+      if(ox < oy){ f = dx < 0 ? -f : f; a.vx -= f; b.vx += f; }
+      else { f = dy < 0 ? -f : f; a.vy -= f; b.vy += f; }
+    }
+    pills.forEach(function(p){
+      if(p.held) return;
+      if(p.x < 0) p.vx = Math.abs(p.vx); else if(p.x + p.w > W) p.vx = -Math.abs(p.vx);
+      if(p.y < 0) p.vy = Math.abs(p.vy); else if(p.y + p.h > H) p.vy = -Math.abs(p.vy);
+      /* ease back to the pill's own calm speed after a nudge */
+      var v = Math.sqrt(p.vx * p.vx + p.vy * p.vy) || 1, m = 1 + (p.s / v - 1) * Math.min(1, 2.5 * dt);
+      p.vx *= m; p.vy *= m;
+      p.x += p.vx * dt; p.y += p.vy * dt;
+      p.a.style.translate = (p.x - p.ox).toFixed(2) + "px " + (p.y - p.oy).toFixed(2) + "px";
+    });
+  }
+  if(window.IntersectionObserver) new IntersectionObserver(function(e){ seen = e[0].isIntersecting; }).observe(box.parentNode);
+  [wide, calm].forEach(function(m){ if(m.addEventListener) m.addEventListener("change", start); });
+  start();
+  if(document.fonts && document.fonts.ready) document.fonts.ready.then(function(){
+    pills.forEach(function(p){ p.w = p.a.offsetWidth; p.h = p.a.offsetHeight; });
+  });
+})();
+
 /* ---------- home hero: the product logos turn like a globe ----------
    Logos sit on a sphere (evenly spread, any number) that turns slowly.
    Drag or swipe to spin it; it pauses while the mouse is over a logo. */

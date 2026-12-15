@@ -834,4 +834,5 @@ body[data-lang="km"] .only-en,body:not([data-lang="km"]) .only-km{display:none}
   .pf-dot{width:9px;height:9px;border-radius:50%;background:#7ab4ff;animation:floaty 6s ease-in-out infinite}
   .pf-dot.d1{left:30px;top:70px}.pf-dot.d2{left:366px;top:92px;background:#f0609e}.pf-dot.d3{left:52px;top:430px;background:#f0609e}.pf-dot.d4{left:516px;top:262px}
 }
+.ptoc.roam a{animation:none;will-change:translate}
 @media (prefers-reduced-motion: reduce){.ptoc a,.pf-art *{animation:none!important}}
