@@ -8,7 +8,7 @@
       prod_by:"ដោយ Jaran Digital", cv_how_h2:"CV ថ្មីរបស់អ្នក ក្នុងបីជំហាន",
       also_eyebrow:"ផលិតផលផ្សេងទៀតពី Jaran", also_h2:"ស្គាល់គ្រួសារ Jaran បន្ថែម", also_p:"កំពុងរៀបមង្គលការ ឬបើកភោជនីយដ្ឋាន? យើងក៏អាចជួយបានដែរ។",
       cvt_cta_h:"រកឃើញគំរូដែលចូលចិត្តហើយឬនៅ?", cvt_cta_p:"ចុច \"ជ្រើសរើសគំរូនេះ\" ឬផ្ញើលេខកូដគំរូមកយើងតាម Telegram។",
-      about_stat_cv:"គំរូ CV", fam_eyebrow:"គ្រួសារ Jaran", fam_h2:"ផលិតផលដប់បី ក្រុមការងារតែមួយ",
+      about_stat_cv:"គំរូ CV", fam_eyebrow:"គ្រួសារ Jaran", fam_h2:"ផលិតផលដប់បួន ក្រុមការងារតែមួយ",
       fam_p:"ផលិតផលនីមួយៗមានគេហទំព័រផ្ទាល់ខ្លួន ហើយដំណើរការដូចគ្នា៖ ប្រាប់យើងពីអ្វីដែលអ្នកត្រូវការ ហើយយើងរៀបចំជូន។",
       chip_lang:"ខ្មែរ និងអង់គ្លេស",
       ct_form_h:"ផ្ញើសារមកយើង", ct_form_p:"សារនេះផ្ញើត្រង់ទៅក្រុមការងាររបស់យើង។ យើងនឹងឆ្លើយតបតាម Telegram ឬទូរសព្ទ។",
@@ -42,6 +42,7 @@
       f_shop2:"KHQR ឬបង់ពេលទទួល", f_shop2p:"អតិថិជនផ្ញើរូបថតការបង់ប្រាក់ អ្នកចុច \"បញ្ជាក់\" បន្ទាប់ពីពិនិត្យធនាគារ។",
       f_shop3:"ក្រុម ឆានែល និងភ្នាក់ងារ", f_shop3p:"ផុសផលិតផលទៅក្រុម និងឆានែលរបស់អ្នក ជាមួយប៊ូតុង \"កុម្ម៉ង់\" ហើយភ្នាក់ងារលក់បន្តមានតម្លៃ និងកម្រៃជើងសារផ្ទាល់ខ្លួន។",
       f_shop4:"ការជូនដំណឹងភ្លាមៗ និងប្រាក់ចំណេញពិត", f_shop4p:"ការកុម្ម៉ង់ថ្មីមកដល់ក្នុង Telegram ភ្លាមៗ ព្រមទាំងរបាយការណ៍លក់ និងប្រាក់ចំណេញប្រចាំថ្ងៃ និងប្រចាំខែ។",
+      pm_school:"គ្រប់គ្រងសាលារៀន ជាមួយ Telegram សម្រាប់មាតាបិតា", tag_school:"សាលាឯកជន", pc_school_p:"គ្រប់គ្រងសាលារៀនពីទូរស័ព្ទ៖ វត្តមាន ថ្លៃសិក្សា ពិន្ទុ និងសៀវភៅតាមដាន ហើយមាតាបិតាទទួលព័ត៌មានគ្រប់យ៉ាងតាម Telegram។", pc_school_t1:"ស្កេនកាតសិស្ស មាតាបិតាដឹងភ្លាមៗ", pc_school_t2:"ថ្លៃសិក្សា និងបង្កាន់ដៃ ជាដុល្លារ និងរៀល", pc_school_t3:"មាតាបិតា និងគ្រូ មិនចាំបាច់ដំឡើងកម្មវិធី", ch_school1:"មាតាបិតាប្រើ Telegram", ch_school3:"យើងរៀបចំជាមួយអ្នក", pp_school_tag:"គ្រប់គ្រងសាលារៀនពីទូរស័ព្ទរបស់អ្នក។", pp_school_p:"Jaran School គឺជាប្រព័ន្ធតែមួយ សម្រាប់ការិយាល័យ គ្រូ និងមាតាបិតា នៃសាលាឯកជននៅកម្ពុជា។ កត់វត្តមានដោយស្កេនកាតសិស្ស ប្រមូលថ្លៃសិក្សា បញ្ចូលពិន្ទុ និងបោះពុម្ពសៀវភៅតាមដាន ហើយមើលឃើញចំណូល និងប្រាក់ចំណេញមួយភ្លែត។ មាតាបិតាតាមដានគ្រប់យ៉ាងនៅក្នុង Telegram ដោយមិនចាំបាច់ដំឡើងកម្មវិធី។ សាលានីមួយៗមានស្លាកសញ្ញា និងពណ៌ផ្ទាល់ខ្លួន។", f_school1:"វត្តមានដោយស្កេនកាត", f_school1p:"គ្រូស្កេនដោយកាមេរ៉ាទូរស័ព្ទធម្មតា។ មាតាបិតាទទួលដំណឹង «បានមកដល់» «មកយឺត» ឬ «មិនទាន់មកដល់» តាម Telegram។", f_school2:"ថ្លៃសិក្សា និងបង្កាន់ដៃ", f_school2p:"សេចក្ដីសង្ខេបការបង់ប្រាក់ និងបង្កាន់ដៃមានលេខរៀង ជាដុល្លារ និងរៀល ព្រមទាំងការរំលឹកស្វ័យប្រវត្តិ។", f_school3:"ពិន្ទុ និងសៀវភៅតាមដាន", f_school3p:"មធ្យមភាគ ចំណាត់ថ្នាក់ និងសៀវភៅតាមដាន PDF ជាអក្សរខ្មែរត្រឹមត្រូវ។ បញ្ចូលពិន្ទុបាន ទោះគ្មានអ៊ីនធឺណិត។", f_school4:"ប្រាក់ចំណេញមួយភ្លែត", f_school4p:"ចំណូល ចំណាយ និងប្រាក់ចំណេញប្រចាំខែ ហើយប្រៀបធៀបឆ្នាំនីមួយៗ។", go_trydemo:"សាកល្បងប្រើ",
       pm_ws:"កន្លែងធ្វើការគ្រប់យ៉ាងក្នុងមួយសម្រាប់អាជីវកម្មរបស់អ្នក", pc_ws_p:"កម្មវិធីតែមួយសម្រាប់អាជីវកម្មទាំងមូល៖ ការងារត្រូវធ្វើ ប្រតិទិន អតិថិជន សម្រង់តម្លៃ និងវិក្កយបត្រ ការកុម្ម៉ង់ ការចំណាយ ស្តុក និងរបាយការណ៍ ជាភាសាខ្មែរ និងអង់គ្លេស។",
       pc_ws_t1:"សម្រង់តម្លៃ និងវិក្កយបត្រជា PDF", pc_ws_t2:"អតិថិជន ដំណើរការលក់ និងការកុម្ម៉ង់", pc_ws_t3:"ការរំលឹកតាម Telegram និងរបាយការណ៍ប្រចាំសប្តាហ៍",
       ch_ws1:"ខ្មែរ · អង់គ្លេស", ch_ws2:"ប្រើបានលើទូរសព្ទ", ch_ws3:"កម្មវិធីឯកជនផ្ទាល់ខ្លួន", pp_ws_tag:"គ្រប់គ្រងអាជីវកម្មទាំងមូលពីកម្មវិធីតែមួយ។",
@@ -77,9 +78,9 @@
       f_dash3:"កិច្ចប្រជុំ", f_dash3p:"កំណត់ចំណាំ និងការសម្រេចចិត្ត រក្សាទុកជាមួយកិច្ចប្រជុំនីមួយៗ។",
       f_dash4:"នាំចេញជា PDF និង Excel", f_dash4p:"ចែករំលែក ឬបោះពុម្ពកំណត់ត្រារបស់អ្នក ពេលណាក៏បាន។",
       go_dash:"បើក Jaran Dashboard",
-      hub_eyebrow:"ផលិតនៅកម្ពុជា · ផលិតផលឌីជីថល ១៣",
+      hub_eyebrow:"ផលិតនៅកម្ពុជា · ផលិតផលឌីជីថល ១៤",
       hub_h1a:"ផលិតផលឌីជីថល សម្រាប់", hub_h1b:"ពេលវេលាសំខាន់ៗក្នុងជីវិត",
-      hub_lead:"ធៀបការ កម្មវិធីរៀបចំថវិកាមង្គលការ ការកត់ចំណងដៃផ្ទាល់ៗ ការចែករំលែករូបថតពីភ្ញៀវ និងប៊ូតថតរូប សម្រាប់ថ្ងៃពិសេសរបស់អ្នក ព្រមទាំងម៉ឺនុយ QR និងប្រព័ន្ធលក់សម្រាប់ភោជនីយដ្ឋាន និងហាង កម្មវិធីគ្រប់គ្រងបន្ទប់ជួលសម្រាប់ម្ចាស់ផ្ទះ ហាងផ្ទាល់ខ្លួនក្នុង Telegram សម្រាប់អ្នកលក់អនឡាញ កម្មវិធីគ្រប់គ្រងការងារគ្រប់យ៉ាងក្នុងមួយសម្រាប់អាជីវកម្ម គេហទំព័រសម្រាប់អាជីវកម្ម CV ដែលធ្វើឲ្យអ្នកលេចធ្លោ និងផ្ទាំងគ្រប់គ្រងពេលវេលា និងលុយកាក់របស់អ្នក។ ក្រុមការងារតែមួយ ជជែកតាម Telegram តែមួយ។",
+      hub_lead:"ធៀបការ កម្មវិធីរៀបចំថវិកាមង្គលការ ការកត់ចំណងដៃផ្ទាល់ៗ ការចែករំលែករូបថតពីភ្ញៀវ និងប៊ូតថតរូប សម្រាប់ថ្ងៃពិសេសរបស់អ្នក ព្រមទាំងម៉ឺនុយ QR និងប្រព័ន្ធលក់សម្រាប់ភោជនីយដ្ឋាន និងហាង កម្មវិធីគ្រប់គ្រងបន្ទប់ជួលសម្រាប់ម្ចាស់ផ្ទះ ហាងផ្ទាល់ខ្លួនក្នុង Telegram សម្រាប់អ្នកលក់អនឡាញ កម្មវិធីគ្រប់គ្រងការងារគ្រប់យ៉ាងក្នុងមួយសម្រាប់អាជីវកម្ម ប្រព័ន្ធគ្រប់គ្រងសាលារៀនសម្រាប់សាលាឯកជន គេហទំព័រសម្រាប់អាជីវកម្ម CV ដែលធ្វើឲ្យអ្នកលេចធ្លោ និងផ្ទាំងគ្រប់គ្រងពេលវេលា និងលុយកាក់របស់អ្នក។ ក្រុមការងារតែមួយ ជជែកតាម Telegram តែមួយ។",
       hub_cta1:"ស្វែងយល់ពីផលិតផល",
       hub_stat1:"ផលិតផល", hub_stat2:"ជាភាសាខ្មែរ និងអង់គ្លេស", hub_stat3_v:"១ សារ", hub_stat3:"ដើម្បីចាប់ផ្តើម",
       hub_prod_eyebrow:"ផលិតផលរបស់យើង", hub_prod_h2:"ផលិតផលទាំងអស់របស់ Jaran",
@@ -114,7 +115,7 @@
       why2_1h:"បង្កើតសម្រាប់កម្ពុជា", why2_1p:"ភាសាខ្មែរ និងអង់គ្លេសគ្រប់ទីកន្លែង ដុល្លារ និងរៀល ABA និង Telegram មានស្រាប់។",
       why2_2h:"យើងរៀបចំជូនអ្នក", why2_2p:"ផ្ញើព័ត៌មានមកយើង ហើយយើងរៀបចំអ្វីៗទាំងអស់ ដើម្បីឲ្យអ្នករីករាយនឹងថ្ងៃពិសេស។",
       hub_contact_p:"ប្រាប់យើងពីផលិតផលដែលអ្នកចាប់អារម្មណ៍។ យើងឆ្លើយតបលឿនបំផុតតាម Telegram។",
-      pp_h1:"ផលិតផលដប់បី។ ក្រុមការងារតែមួយ។",
+      pp_h1:"ផលិតផលដប់បួន។ ក្រុមការងារតែមួយ។",
       pp_lead:"ផលិតផលទាំងអស់របស់ Jaran Digital នៅកន្លែងតែមួយ។ ចុចលើផលិតផលណាមួយ ឬផ្ញើសារមកយើងតាម Telegram ហើយយើងនឹងជួយអ្នកជ្រើសរើស។",
       pp_cta_h:"មិនប្រាកដថាត្រូវការមួយណា?", pp_cta_p:"ប្រាប់យើងពីកម្មវិធី ឬអាជីវកម្មរបស់អ្នក ហើយយើងនឹងណែនាំផលិតផលដែលសមស្រប។",
       ch_invite2:"រួចរាល់ក្នុង ១–២ ថ្ងៃ", ch_invite3:"ប្រើបានលើទូរសព្ទគ្រប់ប្រភេទ",
@@ -260,7 +261,7 @@
       about_p3:"រាល់គម្រោងចាប់ផ្តើមដោយការសន្ទនាដ៏សាមញ្ញមួយ។ អ្នកប្រាប់យើងពីអ្វីដែលអ្នកត្រូវការ យើងបង្ហាញជម្រើស ហើយរួមគ្នាកែសម្រួលរហូតដល់ត្រឹមត្រូវ។",
       about_stat1:"គំរូរចនា", about_stat2:"ផលិតផល",
       about_stat3:"ឆ្លើយតបតាម Telegram", about_stat4:"ភាសាបម្រើសេវា",
-      about_stat1_v:"400+", about_stat2_v:"13", about_stat3_v:"< 24 ម៉ោង", about_stat4_v:"ខ្មែរ / EN",
+      about_stat1_v:"400+", about_stat2_v:"14", about_stat3_v:"< 24 ម៉ោង", about_stat4_v:"ខ្មែរ / EN",
       about_how_eyebrow:"របៀបធ្វើការ", about_how_h2:"របៀបដែលយើងធ្វើការជាមួយអ្នក",
       about_pr1_h:"ស្តាប់", about_pr1_p:"យើងសួរនាំពីគោលដៅ រចនាបថ និងកាលបរិច្ឆេទរបស់អ្នក មុននឹងចាប់ផ្តើម។",
       about_pr2_h:"ស្នើរចនា", about_pr2_p:"យើងណែនាំគំរូ ឬរចនាថ្មីមួយដែលសមនឹងអ្នក ព្រមទាំងតម្លៃច្បាស់លាស់។",
@@ -294,7 +295,7 @@
       prod_by:"by Jaran Digital", cv_how_h2:"Your new CV in three steps",
       also_eyebrow:"Also from Jaran", also_h2:"More from the Jaran family", also_p:"Planning a wedding or running a restaurant? We can help there too.",
       cvt_cta_h:"Found one you like?", cvt_cta_p:"Tap \"Choose this template\" on it, or send us its code on Telegram.",
-      about_stat_cv:"CV templates", fam_eyebrow:"The Jaran family", fam_h2:"Thirteen products, one team",
+      about_stat_cv:"CV templates", fam_eyebrow:"The Jaran family", fam_h2:"Fourteen products, one team",
       fam_p:"Each product has its own website, and they all work the same way: tell us what you need and we set it up.",
       chip_lang:"Khmer & English",
       ct_form_h:"Send us a message", ct_form_p:"It goes straight to our team. We'll reply on Telegram or by phone.",
@@ -328,6 +329,7 @@
       f_shop2:"KHQR or cash on delivery", f_shop2p:"Customers send the payment screenshot; you tap Confirm after checking the bank.",
       f_shop3:"Groups, channels and agents", f_shop3p:"Post products to your groups and channels with an Order button, and give resale agents their own prices and commission.",
       f_shop4:"Instant alerts and real profit", f_shop4p:"New orders arrive in Telegram straight away, with daily and monthly sales and profit reports.",
+      pm_school:"School management with Telegram for parents", tag_school:"Private schools", pc_school_p:"Run your school from your phone: attendance, fees, scores and report cards, with every update sent to parents on Telegram.", pc_school_t1:"Scan a student card, parents know in seconds", pc_school_t2:"Fees and receipts in dollars and riel", pc_school_t3:"Nothing to install for parents and teachers", ch_school1:"Parents on Telegram", ch_school3:"We set it up with you", pp_school_tag:"Run your school from your phone.", pp_school_p:"Jaran School is one system for the office, teachers and parents of private schools in Cambodia. Take attendance by scanning student cards, collect fees, enter scores and print report cards, and see income and profit at a glance. Parents follow everything inside Telegram, with no app to install. Each school has its own logo and colours.", f_school1:"Card scan attendance", f_school1p:"Teachers scan with a normal phone camera. Parents get \"arrived\", \"late\" or \"not arrived yet\" on Telegram.", f_school2:"Fees and receipts", f_school2p:"Payment summaries and numbered receipts in dollars and riel, with automatic reminders.", f_school3:"Scores and report cards", f_school3p:"Averages, ranks and PDF report cards in correct Khmer. Scores can be entered offline.", f_school4:"Profit at a glance", f_school4p:"Income, expenses and profit by month, with years side by side.", go_trydemo:"Try the demo",
       pm_ws:"All-in-one workspace for your business", pc_ws_p:"One app for your whole business: tasks, calendar, customers, quotes and invoices, orders, expenses, stock and reports, in Khmer and English.",
       pc_ws_t1:"Quotes and invoices as PDF", pc_ws_t2:"Customers, sales pipeline and orders", pc_ws_t3:"Telegram reminders and weekly reports",
       ch_ws1:"Khmer · English", ch_ws2:"Works on your phone", ch_ws3:"Your own private copy", pp_ws_tag:"Run your whole business from one app.",
@@ -363,9 +365,9 @@
       f_dash3:"Meetings", f_dash3p:"Notes and decisions kept with every meeting.",
       f_dash4:"Export to PDF and Excel", f_dash4p:"Share or print your records any time.",
       go_dash:"Open Jaran Dashboard",
-      hub_eyebrow:"Made in Cambodia · 13 digital products",
+      hub_eyebrow:"Made in Cambodia · 14 digital products",
       hub_h1a:"Digital products for", hub_h1b:"life's big moments",
-      hub_lead:"Wedding invitations, a wedding budget planner, a live gift book, guest photo sharing and a photobooth for your big day, plus QR menus and a point of sale for restaurants and shops, a room rental manager for landlords, your own shop inside Telegram for online sellers, an all-in-one workspace to run your business, websites for your business, CVs that get you noticed and a dashboard for your days and your money. One team, one Telegram chat.",
+      hub_lead:"Wedding invitations, a wedding budget planner, a live gift book, guest photo sharing and a photobooth for your big day, plus QR menus and a point of sale for restaurants and shops, a room rental manager for landlords, your own shop inside Telegram for online sellers, an all-in-one workspace to run your business, a school management system for private schools, websites for your business, CVs that get you noticed and a dashboard for your days and your money. One team, one Telegram chat.",
       hub_cta1:"Explore our products",
       hub_stat1:"products", hub_stat2:"in Khmer and English", hub_stat3_v:"1 chat", hub_stat3:"to get started",
       hub_prod_eyebrow:"Our products", hub_prod_h2:"Everything Jaran makes",
@@ -400,7 +402,7 @@
       why2_1h:"Made for Cambodia", why2_1p:"Khmer and English everywhere, dollars and riel, ABA and Telegram built in.",
       why2_2h:"We set it up for you", why2_2p:"Send us your details and we do the setup, so you can enjoy the day.",
       hub_contact_p:"Tell us which product you're interested in. We reply fastest on Telegram.",
-      pp_h1:"Thirteen products. One friendly team.",
+      pp_h1:"Fourteen products. One friendly team.",
       pp_lead:"Everything Jaran Digital makes, in one place. Jump to a product, or message us on Telegram and we'll help you choose.",
       pp_cta_h:"Not sure which one you need?", pp_cta_p:"Tell us about your event or business and we'll suggest the right products.",
       ch_invite2:"Ready in 1–2 days", ch_invite3:"Works on any phone",
@@ -546,7 +548,7 @@
       about_p3:"Every project starts with a simple conversation. You tell us what you need, we show you the options, and we refine it together until it's right.",
       about_stat1:"Design templates", about_stat2:"Products",
       about_stat3:"Telegram response", about_stat4:"Languages served",
-      about_stat1_v:"400+", about_stat2_v:"13", about_stat3_v:"< 24 hrs", about_stat4_v:"KH / EN",
+      about_stat1_v:"400+", about_stat2_v:"14", about_stat3_v:"< 24 hrs", about_stat4_v:"KH / EN",
       about_how_eyebrow:"How We Work", about_how_h2:"How we work with you",
       about_pr1_h:"Listen", about_pr1_p:"We ask about your goal, your style, and your deadline before anything gets designed.",
       about_pr2_h:"Propose", about_pr2_p:"We suggest a template or design something new to suit you — with clear, upfront pricing.",
@@ -1250,13 +1252,13 @@
   var box = document.querySelector(".pfloat .ptoc");
   if(!box || !window.matchMedia || !window.requestAnimationFrame) return;
   var wide = matchMedia("(min-width:1080px)"), calm = matchMedia("(prefers-reduced-motion: reduce)");
-  var GAP = 10, pills = [], raf = 0, last = 0, seen = true;
+  var GAP = 12, pills = [], raf = 0, last = 0, seen = true;
   function start(){
     stop();
     if(!wide.matches || calm.matches) return;
     box.classList.add("roam");
     pills = [].map.call(box.children, function(a){
-      var s = 24 + Math.random() * 16, h = Math.random() * 6.283;
+      var s = 42 + Math.random() * 24, h = Math.random() * 6.283;
       return {a:a, ox:a.offsetLeft, oy:a.offsetTop, x:a.offsetLeft, y:a.offsetTop, w:a.offsetWidth, h:a.offsetHeight,
               s:s, vx:Math.cos(h) * s, vy:Math.sin(h) * s, turn:0};
     });
@@ -1284,7 +1286,7 @@
       var dx = (b.x + b.w / 2) - (a.x + a.w / 2), dy = (b.y + b.h / 2) - (a.y + a.h / 2);
       var ox = (a.w + b.w) / 2 + GAP - Math.abs(dx), oy = (a.h + b.h) / 2 + GAP - Math.abs(dy);
       if(ox <= 0 || oy <= 0) continue;
-      var f = Math.min(ox, oy) * 14 * dt;
+      var f = Math.min(ox, oy) * 34 * dt;
       if(ox < oy){ f = dx < 0 ? -f : f; a.vx -= f; b.vx += f; }
       else { f = dy < 0 ? -f : f; a.vy -= f; b.vy += f; }
     }
