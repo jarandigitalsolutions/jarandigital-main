@@ -54,7 +54,7 @@
       go_livedemo:"សាកល្បងកម្មវិធីគំរូ",
       pm_bud:"កម្មវិធីរៀបចំថវិកាមង្គលការ", pc_bud_p:"រៀបចំថវិកាមង្គលការទាំងមូលជាមួយគ្នា៖ មិនភ្លេច និងមិនលើសថវិកា។",
       pc_bud_t1:"ថវិកាតាមប្រភេទ ជាដុល្លារ និងរៀល", pc_bud_t2:"ការបង់ប្រាក់ បង្កាន់ដៃ និងការរំលឹក", pc_bud_t3:"អ្នកផ្គត់ផ្គង់ ភ្ញៀវ និងប្លង់តុ",
-      bud_where:"វេបសាយ · Android", j_prep:"ពេលកំពុងរៀបចំ", j_bud:"រៀបចំគ្រប់ការចំណាយ និងការបង់ប្រាក់ជាមួយគ្នា ដើម្បីកុំឱ្យលើសថវិកា។",
+      bud_where:"វេបសាយ · Android", j_prep:"ជំហានដំបូង", free:"ឥតគិតថ្លៃ", get_free:"យកដោយឥតគិតថ្លៃ", bud_free:"ឥតគិតថ្លៃ។ ក្រុមការងារយើងរៀបចំជូនអ្នក។", j_bud:"រៀបចំគ្រប់ការចំណាយ និងការបង់ប្រាក់ជាមួយគ្នា ដើម្បីកុំឱ្យលើសថវិកា។",
       pp_bud_tag:"រៀបចំមង្គលការជាមួយគ្នា។ មិនភ្លេច មិនលើសថវិកា។",
       pp_bud_p:"កម្មវិធីរៀបចំថវិកាមង្គលការ សម្រាប់គូស្វាមីភរិយានៅកម្ពុជា ជាភាសាខ្មែរ និងអង់គ្លេស។ កំណត់ថវិកាតែមួយសម្រាប់កូនក្រមុំ និងកូនកំលោះ តាមដានប្រាក់កក់ និងការបង់ប្រាក់គ្រប់ដំណាក់កាល ប្រៀបធៀបអ្នកផ្គត់ផ្គង់ ហើយរក្សាបញ្ជីការងារ បញ្ជីភ្ញៀវ និងប្លង់តុនៅកន្លែងតែមួយ។ ឪពុកម្តាយអាចតាមដានតាមតំណមើលតែប៉ុណ្ណោះ។",
       ch_bud3:"វេបសាយ និង Android",
@@ -80,7 +80,7 @@
       go_dash:"បើក Jaran Dashboard",
       hub_eyebrow:"ផលិតនៅកម្ពុជា · ផលិតផលឌីជីថល ១៤",
       hub_h1a:"ផលិតផលឌីជីថល សម្រាប់", hub_h1b:"ពេលវេលាសំខាន់ៗក្នុងជីវិត",
-      hub_lead:"ធៀបការ កម្មវិធីរៀបចំថវិកាមង្គលការ ការកត់ចំណងដៃផ្ទាល់ៗ ការចែករំលែករូបថតពីភ្ញៀវ និងប៊ូតថតរូប សម្រាប់ថ្ងៃពិសេសរបស់អ្នក ព្រមទាំងម៉ឺនុយ QR និងប្រព័ន្ធលក់សម្រាប់ភោជនីយដ្ឋាន និងហាង កម្មវិធីគ្រប់គ្រងបន្ទប់ជួលសម្រាប់ម្ចាស់ផ្ទះ ហាងផ្ទាល់ខ្លួនក្នុង Telegram សម្រាប់អ្នកលក់អនឡាញ កម្មវិធីគ្រប់គ្រងការងារគ្រប់យ៉ាងក្នុងមួយសម្រាប់អាជីវកម្ម ប្រព័ន្ធគ្រប់គ្រងសាលារៀនសម្រាប់សាលាឯកជន គេហទំព័រសម្រាប់អាជីវកម្ម CV ដែលធ្វើឲ្យអ្នកលេចធ្លោ និងផ្ទាំងគ្រប់គ្រងពេលវេលា និងលុយកាក់របស់អ្នក។ ក្រុមការងារតែមួយ ជជែកតាម Telegram តែមួយ។",
+      hub_lead:"កម្មវិធីរៀបចំថវិកាមង្គលការឥតគិតថ្លៃ ធៀបការ ការកត់ចំណងដៃផ្ទាល់ៗ ការចែករំលែករូបថតពីភ្ញៀវ និងប៊ូតថតរូប សម្រាប់ថ្ងៃពិសេសរបស់អ្នក ព្រមទាំងម៉ឺនុយ QR និងប្រព័ន្ធលក់សម្រាប់ភោជនីយដ្ឋាន និងហាង កម្មវិធីគ្រប់គ្រងបន្ទប់ជួលសម្រាប់ម្ចាស់ផ្ទះ ហាងផ្ទាល់ខ្លួនក្នុង Telegram សម្រាប់អ្នកលក់អនឡាញ កម្មវិធីគ្រប់គ្រងការងារគ្រប់យ៉ាងក្នុងមួយសម្រាប់អាជីវកម្ម ប្រព័ន្ធគ្រប់គ្រងសាលារៀនសម្រាប់សាលាឯកជន គេហទំព័រសម្រាប់អាជីវកម្ម CV ដែលធ្វើឲ្យអ្នកលេចធ្លោ និងផ្ទាំងគ្រប់គ្រងពេលវេលា និងលុយកាក់របស់អ្នក។ ក្រុមការងារតែមួយ ជជែកតាម Telegram តែមួយ។",
       hub_cta1:"ស្វែងយល់ពីផលិតផល",
       hub_stat1:"ផលិតផល", hub_stat2:"ជាភាសាខ្មែរ និងអង់គ្លេស", hub_stat3_v:"១ សារ", hub_stat3:"ដើម្បីចាប់ផ្តើម",
       hub_prod_eyebrow:"ផលិតផលរបស់យើង", hub_prod_h2:"ផលិតផលទាំងអស់របស់ Jaran",
@@ -101,7 +101,7 @@
       pc_cv_t1:"គំរូជាង ៣០០ ជាភាសាអង់គ្លេស ខ្មែរ និងចិន", pc_cv_t2:"អ្នករចនាធ្វើជាមួយអ្នក", pc_cv_t3:"ជាធម្មតារួចរាល់ក្នុងថ្ងៃតែមួយ",
       go_visit:"ចូលមើល", go_designs:"មើលគំរូ", go_templates:"មើលគំរូ", ask_tg:"សួរតាម Telegram", cv_how:"របៀបដំណើរការ",
       j_eyebrow:"សម្រាប់មង្គលការ", j_h2:"មង្គលការរបស់អ្នក ពីដើមដល់ចប់",
-      j_p:"ផលិតផលប្រាំដែលធ្វើការជាមួយគ្នា ចាប់ពីថ្ងៃអញ្ជើញភ្ញៀវ រហូតដល់រូបថតដែលអ្នករក្សាទុកជារៀងរហូត។",
+      j_p:"ផលិតផលប្រាំដែលធ្វើការជាមួយគ្នា ចាប់ពីការរៀបចំថវិកាដំបូង រហូតដល់រូបថតដែលអ្នករក្សាទុកជារៀងរហូត។",
       j_before:"មុនថ្ងៃមង្គល", j_onday:"នៅថ្ងៃមង្គល", j_after:"នៅថ្ងៃមង្គល និងក្រោយមក",
       j_invite:"ផ្ញើធៀបការដ៏ស្រស់ស្អាត មានផែនទី កម្មវិធី និងរាប់ថយក្រោយ។",
       j_gift:"អ្នកជំនួយកត់ចំណងដៃ ហើយអ្នកឃើញចំនួនសរុបផ្ទាល់ៗ។",
@@ -341,7 +341,7 @@
       go_livedemo:"Try the live demo",
       pm_bud:"Wedding budget planner", pc_bud_p:"Plan the whole wedding budget together: nothing forgotten, nothing over budget.",
       pc_bud_t1:"Budget by category, in dollars and riel", pc_bud_t2:"Payments, receipts and reminders", pc_bud_t3:"Suppliers, guests and seating plan",
-      bud_where:"Web · Android", j_prep:"While you prepare", j_bud:"Plan every cost and payment together, so nothing goes over budget.",
+      bud_where:"Web · Android", j_prep:"First step", free:"FREE", get_free:"Get it free", bud_free:"Free. Our team sets it up for you.", j_bud:"Plan every cost and payment together, so nothing goes over budget.",
       pp_bud_tag:"Plan the wedding together. Nothing forgotten, nothing over budget.",
       pp_bud_p:"A wedding budget planner for couples in Cambodia, in Khmer and English. Set one budget for the bride and groom, track every deposit and payment, compare suppliers, and keep the checklist, guest list and seating plan in one place. Parents can follow along with a read-only link.",
       ch_bud3:"Web and Android",
@@ -367,7 +367,7 @@
       go_dash:"Open Jaran Dashboard",
       hub_eyebrow:"Made in Cambodia · 14 digital products",
       hub_h1a:"Digital products for", hub_h1b:"life's big moments",
-      hub_lead:"Wedding invitations, a wedding budget planner, a live gift book, guest photo sharing and a photobooth for your big day, plus QR menus and a point of sale for restaurants and shops, a room rental manager for landlords, your own shop inside Telegram for online sellers, an all-in-one workspace to run your business, a school management system for private schools, websites for your business, CVs that get you noticed and a dashboard for your days and your money. One team, one Telegram chat.",
+      hub_lead:"A free wedding budget planner, wedding invitations, a live gift book, guest photo sharing and a photobooth for your big day, plus QR menus and a point of sale for restaurants and shops, a room rental manager for landlords, your own shop inside Telegram for online sellers, an all-in-one workspace to run your business, a school management system for private schools, websites for your business, CVs that get you noticed and a dashboard for your days and your money. One team, one Telegram chat.",
       hub_cta1:"Explore our products",
       hub_stat1:"products", hub_stat2:"in Khmer and English", hub_stat3_v:"1 chat", hub_stat3:"to get started",
       hub_prod_eyebrow:"Our products", hub_prod_h2:"Everything Jaran makes",
@@ -388,7 +388,7 @@
       pc_cv_t1:"300+ templates in English, Khmer and Chinese", pc_cv_t2:"A designer builds it with you", pc_cv_t3:"Usually ready the same day",
       go_visit:"Visit site", go_designs:"See designs", go_templates:"See templates", ask_tg:"Ask on Telegram", cv_how:"How it works",
       j_eyebrow:"For weddings", j_h2:"Your wedding, start to finish",
-      j_p:"Five products that work together, from the day guests are invited to the photos you keep forever.",
+      j_p:"Five products that work together, from the first budget to the photos you keep forever.",
       j_before:"Before the day", j_onday:"On the day", j_after:"On the day and after",
       j_invite:"Send a beautiful invitation with the map, programme and countdown.",
       j_gift:"Helpers record every gift and you see the totals live.",
@@ -1214,7 +1214,7 @@
       entries.forEach(function(entry){
         if(entry.isIntersecting){ entry.target.classList.add("show"); ro.unobserve(entry.target); }
       });
-    }, {threshold:.12});
+    }, {rootMargin:"0px 0px -60px 0px"});
     document.querySelectorAll(".reveal:not(.show)").forEach(function(el){ ro.observe(el); });
 
     /* back to top */
